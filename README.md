@@ -108,7 +108,7 @@ SOURCE music_database.sql;
 
 ## 👩‍💻 Author
 
-**[Your Name]**
+**[Mohana Hiranmayi Surampudi]**
 B.Tech CSE (Data Science)
 Geethanjali College of Engineering and Technology
 
